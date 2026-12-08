@@ -34,3 +34,5 @@ decisions and what comes next.
 Apache-2.0 (`LICENSE`). Protocol knowledge from
 [junghome](https://github.com/ernetas/junghome) (MIT); see
 `THIRD_PARTY_NOTICES.md`.
+
+JUNG HOME and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by JUNG.

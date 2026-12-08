@@ -160,3 +160,5 @@ each press twice, about 1 s apart: a second press of the same button within
 - **"/data is unreadable"**: the integration works, but learns and keeps
   nothing (certificate, identity, stops); type the fingerprint of the
   certificate in the configuration.
+
+JUNG HOME and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by JUNG.

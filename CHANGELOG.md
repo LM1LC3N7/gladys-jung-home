@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice for JUNG HOME (no logo: the official site could not be read)
+
 ## [0.1.1] - 2026-11-06
 
 ### Added

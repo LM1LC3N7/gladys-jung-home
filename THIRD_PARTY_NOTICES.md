@@ -73,3 +73,5 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 The files under `test/kit/` are copied from gladys-testkit, by the author of
 this integration, under the Apache License 2.0 (same license as this
 repository).
+
+JUNG HOME and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by JUNG.

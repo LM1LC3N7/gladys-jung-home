@@ -100,3 +100,4 @@ Handoff document: what is done, what was decided, what comes next.
 - The gateway serves many clients (the app polls every 5 s): reads, commands
   (6 at most at once) and stops use their own connections; a stop never waits
   for a slot.
+- 2026-12-08 — Logo: not found; https://www.jung-group.com/ and https://www.jung.de/ answer 403 (Cloudflare challenge, not bypassed), so no logo, brand page, terms or holder could be read; the notice says "their respective owner"; to retry later.

@@ -171,3 +171,5 @@ appui sur le même bouton dans les 1,2 s est ignoré.
 - **« /data est illisible »** : l'intégration fonctionne, mais n'apprend ni ne
   garde rien (certificat, identité, arrêts) ; saisissez l'empreinte du
   certificat dans la configuration.
+
+JUNG HOME et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec JUNG ni approuvée par JUNG.

@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-08
+
 ### Changed
 
 - Trademark notice for JUNG HOME (no logo: the official site could not be read)
@@ -32,5 +34,6 @@ the notes of the version's GitHub Release.
 - Sockets switched on only once declared safe; heating setpoints (5 to 30 °C)
   and JUNG HOME scenes off by default.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-jung-home/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-jung-home/compare/v0.1.2...HEAD
+[0.1.2]: https://github.com/LM1LC3N7/gladys-jung-home/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-jung-home/releases/tag/v0.1.1
